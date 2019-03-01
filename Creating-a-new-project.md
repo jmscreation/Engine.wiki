@@ -20,11 +20,11 @@ This is for the 32bit compiler
 `GNU GCC 7.3.0 Compiler`
 
 32bit Toolchain setup:
-![32bit](https://pasteboard.co/I3rVKto.png)
+[Image](https://pasteboard.co/I3rVKto.png)
 
 
 This is for the 64bit compiler
 `GNU GCC 7.3.0 64bit Compiler`
 
 64bit Toolchain setup:
-![64bit](https://pasteboard.co/I3rWqws.png)
+[Image](https://pasteboard.co/I3rWqws.png)
