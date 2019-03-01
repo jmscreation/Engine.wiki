@@ -11,3 +11,6 @@ Firstly, go ahead an download the Engine _New Game_ Template from the [Engine Te
 Then, follow the instructions on how to install the template into your CodeBlocks user defined template directory.
 
 Now if you are unsure as to what compiler you have, I strongly suggest you download the compilers that come with the Engine. Download the 32bit + 64bit compilers [here](https://drive.google.com/file/d/1eP2pXOpo5BoWE7jLX24OWZvxNyXDGaJx/view?usp=sharing).
+
+
+When setting up the compiler, I suggest copying the default > GNU GCC Compiler in the CodeBlocks compiler settings.
