@@ -13,4 +13,19 @@ Then, follow the instructions on how to install the template into your CodeBlock
 Now if you are unsure as to what compiler you have, I strongly suggest you download the compilers that come with the Engine. Download the 32bit + 64bit compilers [here](https://drive.google.com/file/d/1eP2pXOpo5BoWE7jLX24OWZvxNyXDGaJx/view?usp=sharing).
 
 
-When setting up the compiler, I suggest copying the default > GNU GCC Compiler in the CodeBlocks compiler settings.
+When setting up the compiler, I suggest copying the default _GNU GCC Compiler_ in the CodeBlocks compiler settings.
+In order for the _Code Blocks Project_ to find the compiler that is used for the engine, you _MUST_ name the compiler exactly as follows:
+
+This is for the 32bit compiler
+`GNU GCC 7.3.0 Compiler`
+
+32bit Toolchain setup:
+![](/toolchain32bit.png)
+
+
+This is for the 64bit compiler
+`GNU GCC 7.3.0 64bit Compiler`
+
+64bit Toolchain setup:
+32bit Toolchain setup:
+![](/toolchain64bit.png)
