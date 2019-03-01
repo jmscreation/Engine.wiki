@@ -6,4 +6,8 @@ _Please note: You do not need to compile the engine in order to use it. There ar
 ***
 
 
-`There is currently no documentation here. Check back soon!`
+Firstly, go ahead an download the Engine _New Game_ Template from the [Engine Template](https://github.com/jmscreation/EngineTemplate).
+
+Then, follow the instructions on how to install the template into your CodeBlocks user defined template directory.
+
+Now if you are unsure as to what compiler you have, I strongly suggest you download the compilers that come with the Engine. Download the 32bit + 64bit compilers [here](https://drive.google.com/file/d/1eP2pXOpo5BoWE7jLX24OWZvxNyXDGaJx/view?usp=sharing).
