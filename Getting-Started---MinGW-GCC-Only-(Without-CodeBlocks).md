@@ -1,10 +1,15 @@
+# MinGW GCC Compiler
+
 Before you can compile, you'll need the MinGW GCC 10.2.0 or newer compiler. You can download that [here](https://github.com/brechtsanders/winlibs_mingw/releases/tag/10.2.0-11.0.0-8.0.0-r7).
 
-Download the [Engine Template]().
+# Get The Template
+
+Download the [Engine Template](https://github.com/jmscreation/EngineTemplate)
+
 
 # Important Linker Settings:
 
-In order to compile your game, you must link the following libraries in this order:
+When making your own build chain, make sure to link the libraries below during the linking process.
 
 `engine64-s`        Engine Framework (64bit)
 
