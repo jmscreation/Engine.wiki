@@ -1,4 +1,6 @@
-Before you can compile, you'll need the MinGW GCC 10.2.0 or newer compiler. You can download that here.
+Before you can compile, you'll need the MinGW GCC 10.2.0 or newer compiler. You can download that [here](https://github.com/brechtsanders/winlibs_mingw/releases/tag/10.2.0-11.0.0-8.0.0-r7).
+
+Download the [Engine Template]().
 
 # Important Linker Settings:
 
