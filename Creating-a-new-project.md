@@ -8,23 +8,22 @@ Firstly, go ahead and download the Engine _New Game_ Template from the [Engine T
 
 Then, follow the instructions on how to install the template into your CodeBlocks user defined template directory.
 
-Now if you are unsure as to what compiler you have, I strongly suggest you download the compilers that come with the Engine. Download the 32bit + 64bit compilers [here](https://drive.google.com/file/d/1eP2pXOpo5BoWE7jLX24OWZvxNyXDGaJx/view?usp=sharing).
+Now if you are unsure as to what compiler you have, I strongly suggest you download the compilers that come with the Engine. Download the 32bit + 64bit compilers [here](https://github.com/brechtsanders/winlibs_mingw/releases/tag/10.2.0-11.0.0-8.0.0-r7).
 
 
 When setting up the compiler, I suggest copying the default _GNU GCC Compiler_ in the CodeBlocks compiler settings.
 In order for the _Code Blocks Project_ to find the compiler that is used for the engine, you _MUST_ name the compiler exactly as follows:
 
-This name is used for the 32bit compiler: `GNU GCC 7.3.0 Compiler`
+This name is used for the 32bit compiler: `GNU GCC 10.2.0 Compiler`
 
 32bit Toolchain setup:
 [Image](https://pasteboard.co/I3rVKto.png)
 
 
-This name is used for the 64bit compiler: `GNU GCC 7.3.0 64bit Compiler`
+This name is used for the 64bit compiler: `GNU GCC 10.2.0 64bit Compiler`
 
 64bit Toolchain setup:
 [Image](https://pasteboard.co/I3rWqws.png)
-
 
 ***
 
